@@ -1,0 +1,34 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Ponto Cego - antes x depois da dublagem</title>
+<style>
+  :root { color-scheme: dark; }
+  body { background:#07060B; color:#E0D8E0; font:16px/1.55 system-ui, "Segoe UI", sans-serif; margin:0; padding:40px; }
+  h1 { color:#fff; font-size:26px; margin:0 0 4px; }
+  h2 { color:#B9A6FF; font-size:14px; letter-spacing:1.2px; text-transform:uppercase; margin:34px 0 8px; }
+  p { max-width:760px; color:#b9b2c9; }
+  .card { background:#0E0A1A; border-left:4px solid #7020F0; border-radius:10px; padding:16px 18px; margin:12px 0; max-width:760px; }
+  .tag { color:#8f86a8; font-size:13px; display:block; margin-bottom:6px; }
+  audio { width:100%; margin-top:4px; }
+  .old { border-left-color:#4a4558; }
+  .note { color:#8f86a8; font-size:14px; }
+  b { color:#fff; }
+</style>
+<h1>Ponto Cego - a mesma fala, duas dublagens</h1>
+<p>As três primeiras linhas do vídeo de arrepio. Mesmo texto, mesmo destino: só a voz mudou.
+Volume equalizado (-16 LUFS) nos dois para a comparação ser justa.</p>
+
+<h2>Antes - Microsoft Maria (SAPI)</h2>
+<div class="card old">
+  <span class="tag">voz sintetica antiga: pausas longas, tom plano</span>
+  <audio controls src="antes-sapi-norm.wav"></audio>
+</div>
+
+<h2>Depois - dublagem humana (edge-tts + direcao)</h2>
+<div class="card">
+  <span class="tag">gancho -> curioso -> explica, com respiracao e pausa musical</span>
+  <audio controls src="depois-edge-norm.wav"></audio>
+</div>
+
+<p class="note">O tempo total cai de 16,9 s para 11,8 s e a variacao de tom sobe de 1,6 st para 3,6 st
+(medido pelo <b>qa.py</b>). Mais conteudo no mesmo minuto, mais emoção por frase.</p>
